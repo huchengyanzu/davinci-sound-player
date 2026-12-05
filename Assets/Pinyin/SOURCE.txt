@@ -1,0 +1,11 @@
+Unicode 17.0.0 Unihan pronunciation data. Tone marks removed; u-diaeresis represented by v; alternate pronunciations retained and shared through kTraditionalVariant mappings.
+
+https://raw.githubusercontent.com/unicode-org/unicodetools/main/unicodetools/data/ucd/17.0.0/Unihan/kMandarin.txt
+SHA256: e549450d76b4f7f79dcf3c928f17f62dc7dcfda904dd4db983a18d4afab221e3
+
+https://raw.githubusercontent.com/unicode-org/unicodetools/main/unicodetools/data/ucd/17.0.0/Unihan/kHanyuPinyin.txt
+SHA256: a77341c11b68985bad97c3c448dd445079f97d4424624f1be03068a4872ab027
+
+https://raw.githubusercontent.com/unicode-org/unicodetools/main/unicodetools/data/ucd/17.0.0/Unihan/kTraditionalVariant.txt
+SHA256: 4eca6285d45070548e6e6c06e4b48c3ca6866d4380e8cb980c512f5d1fc71895
+

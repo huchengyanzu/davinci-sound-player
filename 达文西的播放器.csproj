@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>达文西的播放器</AssemblyName>
+    <RootNamespace>DavinciMusic</RootNamespace>
+    <Version>1.0.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\davinci.ico</ApplicationIcon>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <DefaultItemExcludes>$(DefaultItemExcludes);artifacts\**;dist\**;release\**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="Assets\davinci.ico" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Assets\DefaultAudio\*.mp3" LogicalName="DefaultAudio.%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Assets\Pinyin\pinyin.tsv" LogicalName="Search.Pinyin" /></ItemGroup>
+</Project>
