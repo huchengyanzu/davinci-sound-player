@@ -8,7 +8,7 @@ Windows 桌面应用，C# / WPF / .NET 10。沿用用户确认的 WPF 原型，�
 
 ## 直接下载
 
-到 [Releases](https://github.com/huchengyanzu/davinci-sound-player/releases/latest) 下载 `达文西的播放器.exe`，双击即可运行。EXE 包含 .NET 10.0.10 运行环境，无需安装 Python、Node.js、.NET、FFmpeg 或第三方解码包。面向 Windows 10 22H2 / Windows 11 x64。
+到 [Releases](https://github.com/huchengyanzu/davinci-sound-player/releases/latest) 下载 `davinci-sound-player-v1.0.0-win-x64.exe`（即“达文西的播放器”），双击即可运行。EXE 包含 .NET 10.0.10 运行环境，无需安装 Python、Node.js、.NET、FFmpeg 或第三方解码包。面向 Windows 10 22H2 / Windows 11 x64。
 
 1. 在“播放列表”里添加音频，或者添加整个文件夹中的音频。
 2. 在“音频设备”里选择麦克风和播放设备。没有声音输入时，可直接打开 Windows 麦克风权限设置。
